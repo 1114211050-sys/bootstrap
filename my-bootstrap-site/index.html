@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap</title>
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Bootstrap</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">首頁</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">特色</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">關於</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center py-5">
+      <div class="container py-4">
+        <h1 class="display-4 fw-bold">歡迎來到 Bootstrap 主題網頁</h1>
+        <p class="lead mb-4">使用 Vite 建置並透過 GitHub Pages 發佈的響應式網頁作業</p>
+        <a href="#features" class="btn btn-light btn-lg">探索更多</a>
+      </div>
+    </header>
+
+    <section id="features" class="container my-5">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">響應式設計</h5>
+              <p class="card-text">使用 Bootstrap Grid 網格系統，自動適應電腦與手機螢幕尺寸。</p>
+              <a href="#" class="btn btn-outline-primary">了解更多</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">豐富元件</h5>
+              <p class="card-text">內建導覽列、卡片、按鈕與互動效果，快速打造現代化介面。</p>
+              <a href="#" class="btn btn-outline-primary">了解更多</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Vite 極速建置</h5>
+              <p class="card-text">存檔後瀏覽器即時更新，並能快速打包發佈至 GitHub Pages。</p>
+              <a href="#" class="btn btn-outline-primary">了解更多</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="about" class="bg-dark text-white text-center py-3 mt-5">
+      <p class="mb-0">&copy; 2026 Bootstrap 作業展示頁面</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
